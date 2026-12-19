@@ -21,4 +21,4 @@ https://www.kaggle.com/competitions/m5-forecasting-accuracy/data
 The sample sales data covers 2021–2023, while the reference calendar covers 2011–2014, so direct date merging is not performed in this version.
 
 ## Author
-Milad Mirzaei — mnt.document@gmail.com
+Mohammad Nabavi Tabatabaei — mnt.document@gmail.com
